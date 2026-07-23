@@ -57,20 +57,6 @@
 
 ---
 
-## 🐍 贡献贪吃蛇
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/marco1997-5/marco1997-5/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/marco1997-5/marco1997-5/output/github-contribution-grid-snake.svg" />
-  <img alt="github contribution snake" src="https://raw.githubusercontent.com/marco1997-5/marco1997-5/output/github-contribution-grid-snake.svg" />
-</picture>
-
-</div>
-
----
-
 <div align="center">
 
 <img src="https://komarev.com/ghpvc/?username=marco1997-5&color=58A6FF&style=for-the-badge&label=Visitors" alt="Visitors" />
